@@ -1,1 +1,1 @@
-# Micrograd
+# Bigram GPT
